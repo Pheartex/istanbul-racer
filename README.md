@@ -12,7 +12,7 @@ An open-world racing game set on the Bosphorus, along 5.25 km of real coastline 
 |---|---|
 | ![Ortaköy from above: tiled roofs, the mosque and the bridge](images/ortakoy.jpg) | ![Bebek bay: boats, the shore and houses on the hillside](images/bebek.jpg) |
 
-**Built with:** Unity 6, C#, Python, Blender
+**Built with:** Unity 6, C#, Python, Blender\
 **Status:** in development since December 2026
 
 The source code is private. This page is here to show the project.
